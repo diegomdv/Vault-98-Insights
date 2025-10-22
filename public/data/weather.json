@@ -1,0 +1,16 @@
+{
+  "resorts": [
+    {
+      "name": "ATELIER Playa Mujeres",
+      "status": "clear",
+      "status_text": "No active systems nearby",
+      "distance_km": 900
+    },
+    {
+      "name": "\u00d3LEO Canc\u00fan Playa",
+      "status": "watch",
+      "status_text": "Tropical disturbance east; monitoring",
+      "distance_km": 450
+    }
+  ]
+}

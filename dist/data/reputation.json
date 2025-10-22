@@ -1,0 +1,20 @@
+[
+  {
+    "resort": "ATELIER Playa Mujeres",
+    "sentiment": "Very Positive",
+    "google": 4.8,
+    "tripadvisor": 4.7,
+    "tripadvisor_destination_rank": "#2 in Playa Mujeres",
+    "tripadvisor_country_rank": "#18 in Mexico",
+    "highlight": "Guests praise service personalisation and dining quality; repeated mentions of 'Handcrafted Hospitality'."
+  },
+  {
+    "resort": "\u00d3LEO Canc\u00fan Playa",
+    "sentiment": "Positive",
+    "google": 4.5,
+    "tripadvisor": 4.4,
+    "tripadvisor_destination_rank": "#5 in Canc\u00fan",
+    "tripadvisor_country_rank": "#32 in Mexico",
+    "highlight": "Beachfront improvements and staff friendliness driving review gains."
+  }
+]

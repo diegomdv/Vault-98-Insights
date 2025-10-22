@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  dashboard:
+    build: .
+    image: adh/pr-satisfaction-dashboard:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./public/data:/usr/share/nginx/html/data:ro
+    restart: unless-stopped

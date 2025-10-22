@@ -1,0 +1,36 @@
+{
+  "months": [
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+  ],
+  "resorts": [
+    {
+      "name": "ATELIER Playa Mujeres",
+      "key": "ATPM",
+      "series": [
+        88,
+        89,
+        90,
+        89,
+        91,
+        91
+      ]
+    },
+    {
+      "name": "\u00d3LEO Canc\u00fan Playa",
+      "key": "OLCP",
+      "series": [
+        85,
+        86,
+        87,
+        86,
+        88,
+        89
+      ]
+    }
+  ]
+}
